@@ -26,7 +26,7 @@ def print_usage():
 def run_solution(day: int, part: int):
     """Run a specific day and part solution."""
     try:
-        module_name = f"aoc2026.day{day:02d}"
+        module_name = f"aoc2025.day{day:02d}"
         module = importlib.import_module(module_name)
         
         if part == 1:
